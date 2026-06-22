@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #05010f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    width: 900px;
+    height: 460px;
+    display: flex;
+    position: relative;
+    border: 2px solid #8b2eff;
+    box-shadow: 
+        0 0 10px #8b2eff,
+        0 0 25px #8b2eff,
+        0 0 60px rgba(139, 46, 255, 0.8);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.left-panel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(135deg, #5f1cc9, #2f0c64);
+    clip-path: polygon(0 0, 100% 0, 78% 100%, 0 100%);
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    z-index: 2;
+}
+
+.left-content {
+    color: white;
+}
+
+.left-content h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.left-content p {
+    width: 230px;
+    font-size: 18px;
+}
+
+.right-panel {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: #030009;
+    color: white;
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 1;
+}
+
+.right-panel h2 {
+    text-align: center;
+    font-size: 44px;
+    margin-bottom: 40px;
+}
+
+.input-box {
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.8);
+    outline: none;
+    padding: 10px 0;
+    color: white;
+    font-size: 18px;
+    box-shadow: 0 2px 0 rgba(139, 46, 255, 0.4);
+}
+
+.input-box input:focus {
+    border-bottom-color: #8b2eff
+}
+
+.input-box input::placeholder {
+    color: #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+   background: linear-gradient(90deg, #7b2ff7, #ff0080);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(139, 46, 255, 0.6);
+    margin-top: 10px;
+}
+
+.signup-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #ddd;
+}
+
+.signup-text span {
+    color: #9b4dff;
+    cursor: pointer;
+}
+
+.signup-text span:hover {
+    text-decoration: underline;
+}
